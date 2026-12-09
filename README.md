@@ -20,7 +20,7 @@ contributors; their copyright notices are kept in the source files.
   `git flow init -d` is run (the old code typed answers into the interactive prompt through an API that is now
   private). Tested end to end against git-flow AVH 1.12.3, including re-init with `-f`.
 - Removed status-bar and data-context overrides that no longer exist in the platform; no internal API left
-  (JetBrains Plugin Verifier: compatible).
+  (JetBrains Plugin Verifier: compatible with IntelliJ IDEA 2025.3.1 and 2026.3.1).
 - Plugin id `dev.arvtek.gitflow`, so it installs next to, not over, the original.
 
 ## Build
